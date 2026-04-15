@@ -38,7 +38,7 @@ mybatis:
 
 logging:
   level:
-    '[com.spring.app]': debug
+    '[com.spring.app]': info
 
 server:
   port: 8002
