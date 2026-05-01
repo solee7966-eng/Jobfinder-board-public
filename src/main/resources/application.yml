@@ -7,9 +7,9 @@ jwt:
 
 solapi:
   enabled: true
-  api-key: "NCSIFFEJP0BPVSQU"
-  api-secret: "JW2CYTPS4P7NLXNA9PAUN0VCBVGJ2IK0"
-  from-phone: "01020660376"
+  api-key: "NCS2CTJRDVCC6AJN"
+  api-secret: "LO9TOTKNCIGRYTZ6PTX55E5QUPX0MWJF"
+  from-phone: "01045331386"
   base-url: "https://api.solapi.com"
 
 spring:
