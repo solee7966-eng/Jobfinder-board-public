@@ -4,7 +4,7 @@ pipeline {
     environment {
         DOCKER_IMAGE = "tott1111/jobfinder-board-anth"
         SERVER_IP = "52.78.3.125"
-        APP_DIR = "/home/ubuntu/jobfinder"
+        APP_DIR = "/usr/local/bin/docker"
     }
 
     tools {
