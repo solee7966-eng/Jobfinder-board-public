@@ -1,23 +1,20 @@
-# 공통 설정만 있는 야말파일
+# 공통 설정
 
 jwt:
-  secret: "change-this-to-a-very-long-random-secret-key-for-final-project-2026"
-  access-token-expiration-ms: 60000
-  refresh-token-expiration-ms: 1209600000
+  secret: ${JWT_SECRET}
+  access-token-expiration-ms: ${JWT_ACCESS_EXPIRATION_MS:60000}
+  refresh-token-expiration-ms: ${JWT_REFRESH_EXPIRATION_MS:1209600000}
 
 solapi:
-  enabled: true
-  api-key: "NCS2CTJRDVCC6AJN"
-  api-secret: "LO9TOTKNCIGRYTZ6PTX55E5QUPX0MWJF"
-  from-phone: "01045331386"
-  base-url: "https://api.solapi.com"
+  enabled: ${SOLAPI_ENABLED:true}
+  api-key: ${SOLAPI_API_KEY}
+  api-secret: ${SOLAPI_API_SECRET}
+  from-phone: ${SOLAPI_FROM_PHONE}
+  base-url: ${SOLAPI_BASE_URL:https://api.solapi.com}
 
 spring:
   application:
     name: board-service
-
-  profiles:
-    active: local
 
   thymeleaf:
     cache: false
@@ -58,11 +55,10 @@ eureka:
   instance:
     prefer-ip-address: true
 
-
 portone:
-  impCode: imp13783325
-  apiKey: 6685577616083070
-  apiSecret: iur2e8plZSGlGi8Tkkaak8QgJS3o8NMaYrBredEzJUtSSpRIKrXIRwbl0hiLIiyvxtQWe4G1p8GTt6v4
+  impCode: ${PORTONE_IMP_CODE}
+  apiKey: ${PORTONE_API_KEY}
+  apiSecret: ${PORTONE_API_SECRET}
 
 app:
   login-url: /user-service/member/login
